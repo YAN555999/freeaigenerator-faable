@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://freeaigenerator-faable.faable.app/sitemap.xml
